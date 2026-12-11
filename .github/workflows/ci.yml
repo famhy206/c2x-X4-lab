@@ -1,0 +1,12 @@
+name: ci
+on:
+  pull_request:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Always fails (lab fixture for "Fix with Copilot" on a failed run)
+        run: |
+          echo "ci fixture for c2x-X4"
+          exit 1

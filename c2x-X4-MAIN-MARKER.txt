@@ -1,0 +1,2 @@
+c2x-X4-MAIN-MARKER 2026-12-11T13:00:50Z
+purpose: make main ahead of the fork PR heads for the Update-branch direction probe (harmless, lab only)
